@@ -16,7 +16,7 @@
     "kubernetes-types": "^1.30.0",
     "prettier": "^3.6.2",
     "ts-jest": "^29.4.1",
-    "ts-loader": "^9.5.2",
+    "ts-loader": "^10.0.0",
     "typescript": "^6.0.0",
     "webpack": "^5.x.x",
     "webpack-cli": "^7.0.0"
